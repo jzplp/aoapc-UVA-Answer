@@ -255,7 +255,7 @@ g++ 1.cpp -o a.out -std=c++11
 | 习题8-9 | UVA-1613 | K度图的着色 | [问题PDF](Chapter-8/UVA-1613.pdf) | [答案代码](Chapter-8/UVA-1613.cpp) |
 | 习题8-10 | UVA-1614 | 奇怪的股市 | [问题PDF](Chapter-8/UVA-1614.pdf) | [答案代码](Chapter-8/UVA-1614.cpp) |
 | 习题8-11 | UVA-1615 | 高速公路 | [问题PDF](Chapter-8/UVA-1615.pdf) | [答案代码](Chapter-8/UVA-1615.cpp) |
-| 习题8-12 | UVA-1153 | 顾客是上帝 | [问题PDF](Chapter-8/UVA-1153.pdf) |  |
+| 习题8-12 | UVA-1153 | 顾客是上帝 | [问题PDF](Chapter-8/UVA-1153.pdf) | [答案代码](Chapter-8/UVA-1153.cpp) |
 | 习题8-13 | UVA-10570 | 外星人聚会 | [问题PDF](Chapter-8/UVA-10570.pdf) |  |
 | 习题8-14 | UVA-1616 | 商队抢劫者 | [问题PDF](Chapter-8/UVA-1616.pdf) |  |
 | 习题8-15 | UVA-1617 | 笔记本 | [问题PDF](Chapter-8/UVA-1617.pdf) |  |
